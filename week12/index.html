@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Project Files</title>
+    <link rel="stylesheet" href="styles.css">
+      <script type="module" src="js/main.js" defer></script>
+  </head>
+  <body>
+    <main class="desk">
+      <header>
+        <h1>Project Files</h1>
+        <p>Open a file to put it on the screen. Open several and see what the computer does.</p>
+      </header>
+
+      <section class="screen" id="screen" aria-live="polite" aria-label="Screen">
+        <h2 id="screen-title">Nothing Open</h2>
+        <p id="screen-summary">Pick a file below.</p>
+        <p class="load" id="screen-load">Load: 0 of 5</p>
+      <p class="notice" id="screen-notice"></p>
+      </section>
+
+      <div class="files" role="group" aria-label="Project files">
+        <project-file project="game-hub"></project-file>
+        <project-file project="the-race"></project-file>
+        <project-file project="tkt"></project-file>
+        <project-file project="sync-or-sink"></project-file>
+        <project-file project="personality"></project-file>
+      </div>
+    </main>
+  </body>
+</html>

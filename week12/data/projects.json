@@ -1,0 +1,20 @@
+{
+  "defaultTheme": { "--bg": "#d9d2c3", "--fg": "#2d2a26", "--accent": "#6b5b4b", "--font": "Georgia, serif" },
+  "projects": [
+    { "id": "game-hub", "kind": "arcade", "title": "Game Hub",
+      "summary": "Five browser games played with two potentiometers and one button.",
+      "theme": { "--bg": "#2a1b5e", "--fg": "#fff3b0", "--accent": "#ff5fa2", "--font": "'Trebuchet MS', sans-serif" } },
+    { "id": "the-race", "kind": "race", "title": "The Race",
+      "summary": "A normal race that turns out to be social commentary.",
+      "theme": { "--bg": "#1c1f24", "--fg": "#f2f2f2", "--accent": "#ff3b30", "--font": "'Arial Narrow', 'Helvetica Neue', sans-serif" } },
+    { "id": "tkt", "kind": "review", "title": "TKT Community",
+      "summary": "An extension to a hairstylist's site centered around client reviews and questions.",
+      "theme": { "--bg": "#f6e3da", "--fg": "#4a2c2a", "--accent": "#c8636b", "--font": "Georgia, serif" } },
+    { "id": "sync-or-sink", "kind": "console", "title": "Sync or Sink",
+      "summary": "A two-player escape room.",
+      "theme": { "--bg": "#0d2b33", "--fg": "#bff3ea", "--accent": "#ffb703", "--font": "ui-monospace, Menlo, monospace" } },
+    { "id": "personality", "kind": "terminal", "title": "Personality Project",
+      "summary": "Cursor behavior and a quiz build a personality hub.",
+      "theme": { "--bg": "#0b1410", "--fg": "#7dff9a", "--accent": "#ff7ad9", "--font": "ui-monospace, Menlo, monospace" } }
+  ]
+}

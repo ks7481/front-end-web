@@ -1,0 +1,40 @@
+@property --bg     { syntax: '<color>'; inherits: true; initial-value: #d9d2c3; }
+@property --fg     { syntax: '<color>'; inherits: true; initial-value: #2d2a26; }
+@property --accent { syntax: '<color>'; inherits: true; initial-value: #6b5b4b; }
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #33463f; color: #f1ede4; font-family: system-ui, sans-serif; line-height: 1.5; }
+.desk { max-width: 60rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+h1 { font: 600 2rem/1.2 Georgia, serif; margin: 0 0 .25rem; }
+header p { max-width: 60ch; margin: 0 0 1.5rem; }
+
+.screen {
+  background: var(--bg); color: var(--fg); font-family: var(--font, Georgia, serif);
+  border: .5rem solid #1f2a26; border-bottom-width: 1.25rem; border-radius: .75rem;
+  padding: 2rem; min-height: 14rem;
+  transition: --bg .6s, --fg .6s, --accent .6s;
+}
+.screen h2 { margin: 0 0 .5rem; font-size: clamp(1.75rem, 5vw, 2.75rem); color: var(--accent); }
+.screen p { max-width: 48ch; margin: 0 0 .75rem; }
+.screen .load { font-weight: 700; }
+.screen .notice { min-height: 1.5em; font-style: italic; }
+.screen[data-alert] { outline: .3rem solid var(--accent); animation: flicker .5s steps(2) infinite; }
+@keyframes flicker { 50% { outline-color: transparent; } }
+
+.files { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+project-file { flex: 1 1 10rem; }
+.tab {
+  width: 100%; text-align: left; font: inherit; cursor: pointer;
+  background: color-mix(in srgb, var(--tab) 30%, #f1ede4); color: #1f1a16;
+  border: 0; border-top: .6rem solid var(--tab); border-radius: .4rem .4rem 0 0;
+  padding: .75rem .9rem 1rem; display: grid; gap: .25rem;
+}
+.tab .name { font-weight: 700; }
+.tab .status { font-size: .875rem; min-height: 1.3em; }
+.tab[aria-pressed="true"] { transform: translateY(-.5rem); background: var(--tab); color: #fff; box-shadow: 0 .5rem 0 -.1rem rgba(0,0,0,.25); }
+.tab:focus-visible { outline: .2rem solid #fff; outline-offset: .2rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .screen { transition: none; }
+  .screen[data-alert] { animation: none; }
+}
